@@ -1,4 +1,4 @@
-# poly-sdk → Python minimal mapping
+# Python minimal mapping
 
 目标：保留最小交易闭环，但扩展为可直接下单与管理订单。
 
